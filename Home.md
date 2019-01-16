@@ -1,6 +1,6 @@
 option (service) = "Bag";  
-option (cpath) = "c";  
-option (spath) = "s";  
+option (cpath) = "bag";  
+option (spath) = "bag";  
 
 message CreateRole_C_0 {  
 　　required string name=1;  
